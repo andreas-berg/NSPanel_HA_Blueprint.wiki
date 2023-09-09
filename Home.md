@@ -121,6 +121,7 @@ packages:
 - **[DONE]** Modified Home-page
 - **[DONE]** New background-imagery and page-transition animations  
 - **[DONE]** Add graph (bar-chart) functionality for showing entso-e/nordpool Electricity Dayahead Spotprice 
+- Reduce file size of TFT (currently over 10MB due to heavy fonts and lot of pictures)
 - Double climate pages, typically my NSPanels act as thermostats for 1 or 2 floor heating areas (w/ in-floor Dallas sensors) 
 - Remove redundant pages from Automations/Blueprint
 -  Implement a ['power flow plus'](https://github.com/flixlix/power-flow-card-plus)-inspired animation on the NSPanel.
